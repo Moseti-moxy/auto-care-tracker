@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Auto Care Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🚗 Auto Care Tracker</h1>
+
+  <!-- Add Car -->
+  <div class="card">
+    <h2>Add Car</h2>
+    <input type="text" id="carName" placeholder="Car Name">
+    <input type="text" id="carModel" placeholder="Model">
+    <button id="addCarBtn">Add Car</button>
+  </div>
+
+  <!-- Add Service -->
+  <div class="card">
+    <h2>Add Maintenance Record</h2>
+    <input type="text" id="service" placeholder="Service (e.g Oil Change)">
+    <input type="date" id="date">
+    <button id="addServiceBtn">Add Record</button>
+  </div>
+
+  <!-- Search -->
+  <div class="card">
+    <h2>Search Car Info (API)</h2>
+    <form id="searchForm">
+      <input type="text" id="search" placeholder="Enter car model (e.g corolla)">
+      <button type="submit">Search</button>
+    </form>
+  </div>
+
+  <!-- Output -->
+  <div class="card">
+    <h2>Results</h2>
+    <ul id="results"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
